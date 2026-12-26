@@ -1,0 +1,5 @@
+Collected on: 2026-12-26 18:09
+Operating system: macOS-27.2.1-arm64-arm-64bit-Mach-O
+Processor: arm64 arm
+Python version: 3.14.7
+Experiment took: 24 seconds
